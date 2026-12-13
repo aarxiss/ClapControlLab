@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Clap Control</string>
+    <string name="title">Clap Control</string>
+    <string name="subtitle">Локальний детектор звукових імпульсів</string>
+    <string name="state_stopped">Зупинено</string>
+    <string name="state_listening">Прослуховування</string>
+    <string name="microphone_status">Дозвіл на мікрофон: %1$s</string>
+    <string name="permission_granted">надано</string>
+    <string name="permission_missing">не надано</string>
+    <string name="level_format">Рівень сигналу: %1$.3f RMS</string>
+    <string name="clap_count">Виявлені імпульси: %1$d</string>
+    <string name="sensitivity_format">Чутливість: %1$d%%</string>
+    <string name="start">Почати прослуховування</string>
+    <string name="stop">Зупинити</string>
+    <string name="permission_title">Доступ до мікрофона</string>
+    <string name="permission_explanation">Мікрофон потрібен лише під час активного прослуховування, щоб обчислювати рівень сигналу та виявляти короткі імпульси. Аудіо обробляється локально, не зберігається і не передається.</string>
+    <string name="permission_denied">Доступ до мікрофона не надано. Прослуховування не запущено.</string>
+    <string name="audio_unavailable">Не вдалося запустити аудіовхід. Перевірте мікрофон і повторіть спробу.</string>
+    <string name="event_detected">Виявлено короткий звуковий імпульс.</string>
+    <string name="stop_reason_background">Прослуховування зупинено після згортання застосунку.</string>
+    <string name="local_processing_note">Обробка виконується локально. Файли аудіо не створюються.</string>
+    <string name="continue_permission">Продовжити</string>
+    <string name="audio_level_description">Поточний нормалізований рівень сигналу</string>
+    <string name="clap_count_description">Кількість виявлених імпульсів</string>
+    <string name="sensitivity_description">Налаштування чутливості детектора</string>
+</resources>
